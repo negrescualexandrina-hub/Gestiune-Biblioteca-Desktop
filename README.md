@@ -1,10 +1,8 @@
 Gestiune-Biblioteca-Desktop
 
-1. Descrierea proiectului
-Gestiune-Biblioteca-Desktop este o aplicație desktop destinată gestionării activităților unei biblioteci.
+1. Descrierea proiectului: Gestiune-Biblioteca-Desktop este o aplicație desktop destinată gestionării activităților unei biblioteci.
 
-2. Scopul proiectului
-Scopul aplicației este de a facilita administrarea cărților, evidența cititorilor și gestionarea împrumuturilor și retururilor.
+2. Scopul proiectului: Scopul aplicației este de a facilita administrarea cărților, evidența cititorilor și gestionarea împrumuturilor și retururilor.
 
 3. Funcționalități principale
 - Vizualizarea catalogului de cărți.
@@ -14,7 +12,7 @@ Scopul aplicației este de a facilita administrarea cărților, evidența citito
 - Gestionarea retururilor.
 - Evidența cărților întârziate.
 
-4. Structura repository
+4. Structura repository: 
 Gestiune-Biblioteca-Desktop/
 docs/
   Documentatie-tehnica.pdf
@@ -25,22 +23,19 @@ prototype/
 README.md
 .gitignore
 
-5. Prototipul Figma
-Prototipul interactiv al aplicației este realizat în Figma și conține ecranele principale ale sistemului.
-https://www.figma.com/proto/4n7M7ctMAuH2pvNPLi88LM/Gestionarea-unei-biblioteci?node-id=0-1&t=FSLPhFeh0VvFh3DK-1
+5. Prototipul Figma: Prototipul interactiv al aplicației este realizat în Figma și conține ecranele principale ale sistemului. https://www.figma.com/proto/4n7M7ctMAuH2pvNPLi88LM/Gestionarea-unei-biblioteci?node-id=0-1&t=FSLPhFeh0VvFh3DK-1
 
 6. Arhitectura modulară
-Aplicația este organizată pe trei straturi:
-1. Interfața grafică (GUI) – permite utilizatorului să interacționeze cu aplicația.
-2. Logica aplicației – gestionează operațiile și verifică datele introduse.
-3. Stratul de date – asigură stocarea și gestionarea informațiilor.
+- Interfața grafică (GUI) – permite utilizatorului să interacționeze cu aplicația.
+- Logica aplicației – gestionează operațiile și verifică datele introduse.
+- Stratul de date – asigură stocarea și gestionarea informațiilor.
+
 GUI ->  Logica aplicației ->  Stratul de date
 
-7. Diagrama UML
-Diagrama UML de cazuri de utilizare prezintă interacțiunea dintre actorii Bibliotecar și Administrator și funcționalitățile sistemului.
-diagrams/Diagrama-UML.png
+7. Diagrama UML de cazuri de utilizare prezintă interacțiunea dintre actorii Bibliotecar și Administrator și funcționalitățile sistemului:
+<img width="1097" height="1002" alt="Diagramă fără titlu drawio" src="https://github.com/user-attachments/assets/61a5c5be-9ca3-4143-aa99-3e551f1e1447" />
 
-8. Tehnologii și instrumente
+9. Tehnologii și instrumente
 - Git – controlul versiunilor.
 - GitHub – gestionarea repository-ului.
 - Figma – proiectarea interfeței și prototipului.
